@@ -55,6 +55,54 @@ build CMakeFiles/lab1AISD.dir/main.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Deb
   OBJECT_DIR = CMakeFiles\lab1AISD.dir
   OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
 
+build CMakeFiles/lab1AISD.dir/RLE.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/RLE.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\RLE.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/HA.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/HA.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\HA.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/BWT.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/BWT.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\BWT.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/MTF.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/MTF.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\MTF.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/LZ77.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/LZ77.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\LZ77.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/LZ78.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/LZ78.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\LZ78.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/LZSS.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/LZSS.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\LZSS.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
+build CMakeFiles/lab1AISD.dir/LZW.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Debug C$:/Users/Gleb/CLionProjects/lab1AISD/LZW.cpp || cmake_object_order_depends_target_lab1AISD
+  DEP_FILE = CMakeFiles\lab1AISD.dir\LZW.cpp.obj.d
+  FLAGS = -g -fdiagnostics-color=always
+  OBJECT_DIR = CMakeFiles\lab1AISD.dir
+  OBJECT_FILE_DIR = CMakeFiles\lab1AISD.dir
+
 
 # =============================================================================
 # Link build statements for EXECUTABLE target lab1AISD
@@ -63,7 +111,7 @@ build CMakeFiles/lab1AISD.dir/main.cpp.obj: CXX_COMPILER__lab1AISD_unscanned_Deb
 #############################################
 # Link the executable lab1AISD.exe
 
-build lab1AISD.exe: CXX_EXECUTABLE_LINKER__lab1AISD_Debug CMakeFiles/lab1AISD.dir/main.cpp.obj
+build lab1AISD.exe: CXX_EXECUTABLE_LINKER__lab1AISD_Debug CMakeFiles/lab1AISD.dir/main.cpp.obj CMakeFiles/lab1AISD.dir/RLE.cpp.obj CMakeFiles/lab1AISD.dir/HA.cpp.obj CMakeFiles/lab1AISD.dir/BWT.cpp.obj CMakeFiles/lab1AISD.dir/MTF.cpp.obj CMakeFiles/lab1AISD.dir/LZ77.cpp.obj CMakeFiles/lab1AISD.dir/LZ78.cpp.obj CMakeFiles/lab1AISD.dir/LZSS.cpp.obj CMakeFiles/lab1AISD.dir/LZW.cpp.obj
   FLAGS = -g
   LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\lab1AISD.dir
